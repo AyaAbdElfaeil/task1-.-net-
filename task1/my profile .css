@@ -1,0 +1,30 @@
+body {
+    font-family: 'serif', 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande';
+    background-color: rgb(236, 229, 250);
+}
+ul{
+list-style-position:inside;
+padding:0;
+align-items :center ;
+
+
+}
+li {
+    text-align: center;
+    font-weight: 300;
+   
+}
+button {
+    background-color: rgb(127, 111, 159);
+    font-weight: 400;
+    color: white;
+    width: 50%;
+    height: 30;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande';
+}
+input {
+    font-family :'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande';
+    color:black ; width :50%;
+    background-color:whitesmoke;
+        height:50px
+}
